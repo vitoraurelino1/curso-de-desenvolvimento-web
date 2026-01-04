@@ -1,0 +1,43 @@
+/*
+* {
+    border: 1px solid red;
+}
+
+.teste {
+    color: blue;
+}*/
+
+/*"Seletor de itens com uma classe específica"*/
+/*p.teste {
+    color: green;
+}*/
+
+/*"Seletores apenas para um item filho de outro, por exemplo
+paragrafos dentro de uma div"*/
+/*div>p {
+    background-color: blue;
+}*/
+/*Obs.: Se o paragrafo estiver dentro de uma lista, por
+exemplo, dentro da div, ele não é considerado filho da
+div e sim da lista, o que não acontece com o seletor
+de descendente
+^^^^^^^^^^^^^^^^*/
+/*div p {
+    color: green;
+}*/
+
+/*"Seletores de irmão adjacente, ou seja, o próximo item de tipo
+especificado após o item também especificado, como o
+próximo parágrafo após h1. Possui a mesma limitação
+lógica que o seletor de filho"*/
+/*h1+p {
+    color: green;
+}*/
+
+/*Seletor de irmão geral: busca qualquer item irmão
+daquele tipo, mas que seja posterior ao item de referência
+não busca itens fora do mesmo bloco
+nem dentro de outro bloco*/
+h1~p {
+    color: pink;
+}

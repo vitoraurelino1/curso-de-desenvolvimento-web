@@ -1,0 +1,25 @@
+.conteudo {
+    border: 1px solid red;
+    width: 150px;
+    /*padding-top: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-bottom: 10px;*/
+    padding: 20px 35px;
+    /*margin-top: 10px;
+    margin-left: 30px;
+    margin-right: 20px;
+    margin-bottom: 40px;
+    
+    OBS.: QUANDO AS MARGENS DE 2 BLOCOS SE ENCONTRAM,
+    É USADO O ESPAÇAMENTO DA MAIOR MARGEM E NÃO TEMOS
+    A SOMA DAS DUAS MARGENS, COMO PODE SE IMAGINAR*/
+
+    margin: 20px 40px;
+}
+.conteudo2 {
+    margin: 30px;
+    padding: 20px 35px;
+    border: 1px solid red;
+    width: 150px;
+}

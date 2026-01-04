@@ -1,0 +1,33 @@
+body{
+    font-family: "Trebuchet MS", Helvetica, sans-serif;
+}
+
+fieldset {
+    margin: 20px 0;
+    padding: 1em;
+    border: 1px solid #ccc;
+    background: #f8f8f8;
+}
+
+legend {
+    font-weight: bold;
+}
+
+label {
+    display: block;
+    cursor: pointer;
+}
+input[type="text"] {
+    margin: 10px 0;
+    width: 50%;  
+}
+
+input[type="radio"]{
+    margin: 10px 5px; 
+}
+
+textarea {
+    margin: 10px 0;
+    width: 70%;
+    height: 100px;
+}

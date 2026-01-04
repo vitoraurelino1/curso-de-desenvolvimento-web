@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posicionamentos (static, relative, absolute, fixed)</title>
+    <style type="text/css">
+        #container {
+            background: #FFF;
+            width: 800px;
+            margin: 10px auto;
+            padding: 10px;
+            position: relative;
+        }
+        body {
+            background: #007fc7;
+        }
+        p {
+            width: 300px;
+        }
+        .relative {
+            border: 1px solid black;
+            position: relative;
+            /*top: 0px;
+            left: 0px;*/
+            bottom: 20px;
+            right: 100px;
+            /*Se comporta como direcionado, dentro do container*/
+        }
+
+        .absolute {
+    
+            position: absolute;
+            border: 1px solid black;
+            top: 0px;
+            right: 20px;
+            background: #f2f2f2;
+            /*Se comporta em referência ao container, se relativo, ou em referência ao corpo, se o container for statico*/
+        }    
+        .fixed {
+            position: fixed;
+            border: 1px solid black;
+            background: #f2f2f2;
+            bottom: 0px;
+            right: 0px;
+            margin: 0px;
+            /* Se comporta ficando sempre na tela, não importa o quanto deslize a página*/
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>Posicionamentos</h1>
+        <p>
+            P1 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur aut id repellat minima asperiores, recusandae, aspernatur nemo quasi ipsa alias deleniti animi, fugit doloremque vel incidunt nesciunt blanditiis hic. Quia! Lorem ipsum dolor sit amet consectetur, adipisicing elit. At, sunt? Commodi sunt nesciunt quos quia, quidem vero culpa fugiat voluptates, sint non deleniti. Dolores ducimus asperiores est eos aperiam dolor!
+        </p>
+        <p class="fixed">
+            P2 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur aut id repellat minima asperiores, recusandae, aspernatur nemo quasi ipsa alias deleniti animi, fugit doloremque vel incidunt nesciunt blanditiis hic. Quia! Lorem ipsum dolor sit amet consectetur, adipisicing elit. At, sunt? Commodi sunt nesciunt quos quia, quidem vero culpa fugiat voluptates, sint non deleniti. Dolores ducimus asperiores est eos aperiam dolor!
+        </p>
+        <p>
+            P3 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur aut id repellat minima asperiores, recusandae, aspernatur nemo quasi ipsa alias deleniti animi, fugit doloremque vel incidunt nesciunt blanditiis hic. Quia! Lorem ipsum dolor sit amet consectetur, adipisicing elit. At, sunt? Commodi sunt nesciunt quos quia, quidem vero culpa fugiat voluptates, sint non deleniti. Dolores ducimus asperiores est eos aperiam dolor!
+        </p>
+        <p>
+            P3 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur aut id repellat minima asperiores, recusandae, aspernatur nemo quasi ipsa alias deleniti animi, fugit doloremque vel incidunt nesciunt blanditiis hic. Quia! Lorem ipsum dolor sit amet consectetur, adipisicing elit. At, sunt? Commodi sunt nesciunt quos quia, quidem vero culpa fugiat voluptates, sint non deleniti. Dolores ducimus asperiores est eos aperiam dolor!
+        </p>
+        <p>
+            P3 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur aut id repellat minima asperiores, recusandae, aspernatur nemo quasi ipsa alias deleniti animi, fugit doloremque vel incidunt nesciunt blanditiis hic. Quia! Lorem ipsum dolor sit amet consectetur, adipisicing elit. At, sunt? Commodi sunt nesciunt quos quia, quidem vero culpa fugiat voluptates, sint non deleniti. Dolores ducimus asperiores est eos aperiam dolor!
+        </p>
+        <p>
+            P3 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur aut id repellat minima asperiores, recusandae, aspernatur nemo quasi ipsa alias deleniti animi, fugit doloremque vel incidunt nesciunt blanditiis hic. Quia! Lorem ipsum dolor sit amet consectetur, adipisicing elit. At, sunt? Commodi sunt nesciunt quos quia, quidem vero culpa fugiat voluptates, sint non deleniti. Dolores ducimus asperiores est eos aperiam dolor!
+        </p>
+        <p>
+            P3 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur aut id repellat minima asperiores, recusandae, aspernatur nemo quasi ipsa alias deleniti animi, fugit doloremque vel incidunt nesciunt blanditiis hic. Quia! Lorem ipsum dolor sit amet consectetur, adipisicing elit. At, sunt? Commodi sunt nesciunt quos quia, quidem vero culpa fugiat voluptates, sint non deleniti. Dolores ducimus asperiores est eos aperiam dolor!
+        </p>
+        <p >
+            P3 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur aut id repellat minima asperiores, recusandae, aspernatur nemo quasi ipsa alias deleniti animi, fugit doloremque vel incidunt nesciunt blanditiis hic. Quia! Lorem ipsum dolor sit amet consectetur, adipisicing elit. At, sunt? Commodi sunt nesciunt quos quia, quidem vero culpa fugiat voluptates, sint non deleniti. Dolores ducimus asperiores est eos aperiam dolor!
+        </p>
+        <p>
+            P3 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur aut id repellat minima asperiores, recusandae, aspernatur nemo quasi ipsa alias deleniti animi, fugit doloremque vel incidunt nesciunt blanditiis hic. Quia! Lorem ipsum dolor sit amet consectetur, adipisicing elit. At, sunt? Commodi sunt nesciunt quos quia, quidem vero culpa fugiat voluptates, sint non deleniti. Dolores ducimus asperiores est eos aperiam dolor!
+        </p>
+    </div>
+</body>
+</html>

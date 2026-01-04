@@ -1,0 +1,15 @@
+body {
+    color: red;
+    border: 1px solid blue;
+    
+}
+
+/*quando aplicados atributos ao mesmo tipo de seletor
+mais de uma vez é considerado apenas o último, a não
+ser que use o comando !important*/
+
+
+/*
+.class {
+    s
+}*/

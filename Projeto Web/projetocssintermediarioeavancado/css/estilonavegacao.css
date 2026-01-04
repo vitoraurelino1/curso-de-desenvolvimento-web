@@ -1,0 +1,27 @@
+ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+ul a {
+    width: 200px;
+    height: 40px;
+    display: block;
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    text-indent: 40px;
+    line-height: 40px;
+    background: #f7b600 url(../imagens/menu.png);
+}
+
+ul a:hover {
+    background-position: right;
+    color: black;
+}
+
+.home #home a, .sobre #sobre a {
+    background-position: right;
+    color: black;
+}
+
